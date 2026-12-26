@@ -34,8 +34,9 @@ interface, integração e documentação.
 
 ## Estudando agora
 
-Rust (agentes de IA) e React.
+Rust (agentes de IA) e React, React Native
 
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/luis-fernando-lopes-146763178/) · luisfernandolopes0@gmail.com
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white) . (55-4799287-2163)
