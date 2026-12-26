@@ -3,7 +3,7 @@
 **Desenvolvedor .NET & React** · GovTech, ERP e SaaS · Brusque, SC
 
 Construo sistemas de gestão para o setor público
-e para empresas que vendem ao governo.
+e para empresas que vendem ao governo, e também para empresa B2B e B2C
 
 ![.NET](https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
